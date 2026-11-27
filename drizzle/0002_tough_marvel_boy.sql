@@ -1,1 +1,0 @@
-ALTER TABLE "orders" ADD COLUMN "pseudo_user" integer NOT NULL;
